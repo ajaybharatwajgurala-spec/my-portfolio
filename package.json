@@ -1,0 +1,9 @@
+{
+  "name": "my-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shadin Kappachali portfolio website demo",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
